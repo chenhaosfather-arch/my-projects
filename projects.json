@@ -1,0 +1,19 @@
+{
+  "targetRoot": "..",
+  "projects": [
+    {
+      "name": "antigravity-context-viewer",
+      "category": "antigravity",
+      "repo": "https://github.com/elviscjn-cjn/antigravity-context-viewer.git",
+      "enabled": true,
+      "notes": "Antigravity 上下文与用量看板、中文界面与免 TUN 代理（零依赖，无需 npm install）"
+    },
+    {
+      "name": "GitHubDesktop2Chinese",
+      "category": "tools",
+      "repo": "https://github.com/cngege/GitHubDesktop2Chinese.git",
+      "enabled": true,
+      "notes": "GitHub Desktop 跨版本中文汉化工具源码与词典"
+    }
+  ]
+}
